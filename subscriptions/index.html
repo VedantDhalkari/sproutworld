@@ -180,13 +180,13 @@
           <h3>Subscription Enquiry Form</h3>
           <form id="sw-sub-form" class="form-grid">
             <div class="input-group">
-              <label for="sub-name">Full Name *</label>
+              <label for="sub-name">Full Name <span style="color:#dc2626;">*</span></label>
               <input id="sub-name" name="sub_name" class="input-control" type="text" required placeholder="Your full name" />
             </div>
             <div class="form-row-2">
               <div class="input-group">
-                <label for="sub-phone">WhatsApp Number *</label>
-                <input id="sub-phone" name="sub_phone" class="input-control" type="tel" required placeholder="10-digit mobile" />
+                <label for="sub-phone">Mobile (Optional)</label>
+                <input id="sub-phone" name="sub_phone" class="input-control" type="tel" placeholder="10-digit mobile" />
               </div>
               <div class="input-group">
                 <label for="sub-plan">Plan Duration</label>
@@ -218,8 +218,8 @@
               </div>
             </div>
             <div class="input-group">
-              <label for="sub-area">Pune Delivery Area *</label>
-              <select id="sub-area" name="sub_area" class="input-control">
+              <label for="sub-area">Pune Delivery Area <span style="color:#dc2626;">*</span></label>
+              <select id="sub-area" name="sub_area" class="input-control" required>
                 <option value="Ambegaon BK">Ambegaon BK</option>
                 <option value="Vadgaon Budruk">Vadgaon Budruk</option>
                 <option value="Sinhagad Road">Sinhagad Road</option>
@@ -230,6 +230,24 @@
                 <option value="Karvenagar">Karvenagar</option>
                 <option value="Other Pune Location">Other Pune Location</option>
               </select>
+            </div>
+            <div class="input-group">
+              <label for="sub-address">Delivery Address / Landmark <span style="color:#dc2626;">*</span></label>
+              <input id="sub-address" name="sub_address" class="input-control" type="text" required placeholder="Flat/Hostel No., Building, Landmark" />
+            </div>
+            <div>
+              <button type="button" id="sub-gps-btn" class="gps-btn">
+                📍 Attach Live GPS Location Pin
+              </button>
+              <input type="hidden" id="sub-gps" value="" />
+              <div id="sub-gps-status" class="gps-status"></div>
+            </div>
+            <label class="checkbox-row" for="sub-age16">
+              <input id="sub-age16" type="checkbox" required />
+              <span>I confirm that I am <strong>16 years or older</strong>.</span>
+            </label>
+            <div class="payment-note-card">
+              <strong>Payment:</strong> Pay via Google Pay / PhonePe / UPI (<strong>8149392776</strong>) or Cash only after owner confirms your subscription on WhatsApp.
             </div>
             <button type="submit" class="btn btn-wa" style="width:100%;">
               Send Subscription Request on WhatsApp →

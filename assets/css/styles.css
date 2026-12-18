@@ -1433,6 +1433,100 @@ button {
   transform: translateX(-50%) translateY(0);
 }
 
+/* ── 2-Step Order Bag Drawer & GPS Location ───────────────────────────────── */
+.drawer-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px 22px;
+  background: var(--sw-lime-soft);
+  border-bottom: 1px solid var(--sw-border);
+}
+
+.drawer-step-pill {
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sw-muted);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--sw-border);
+}
+
+.drawer-step-pill.active {
+  background: var(--sw-forest);
+  color: var(--sw-lime);
+  border-color: var(--sw-forest);
+}
+
+.gps-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--sw-lime-soft);
+  border: 1.5px dashed var(--sw-emerald);
+  color: var(--sw-forest);
+  font-weight: 600;
+  font-size: 0.86rem;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.gps-btn:hover {
+  background: var(--sw-lime);
+}
+
+.gps-status {
+  font-size: 0.78rem;
+  color: var(--sw-emerald);
+  font-weight: 600;
+  margin-top: 5px;
+  word-break: break-all;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--sw-cream-alt);
+  border: 1px solid var(--sw-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  color: var(--sw-forest);
+  cursor: pointer;
+}
+
+.checkbox-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--sw-forest);
+  flex-shrink: 0;
+}
+
+.payment-note-card {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 12px;
+  padding: 11px 13px;
+  font-size: 0.82rem;
+  color: var(--sw-forest-dark);
+}
+
+.payment-note-card strong {
+  color: var(--sw-forest);
+}
+
+/* Sticky Mobile Bottom Order Bar */
+.mobile-bag-bar {
+  display: none;
+}
+
 /* ── Subpage Banner & Legal Content ───────────────────────────────────────── */
 .page-banner {
   background: linear-gradient(135deg, var(--sw-forest) 0%, var(--sw-forest-dark) 100%);
@@ -1532,12 +1626,51 @@ button {
 }
 
 @media (max-width: 768px) {
+  body {
+    padding-bottom: 76px;
+  }
+  .topbar {
+    font-size: 0.76rem;
+    padding: 7px 12px;
+  }
+  .topbar-inner {
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+  }
+  .header-inner {
+    padding: 8px 14px;
+    gap: 10px;
+  }
+  .brand-logo {
+    width: 44px;
+    height: 44px;
+  }
+  .brand-name {
+    font-size: 1.28rem;
+  }
+  .brand-sub {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+  }
   .nav-links,
   .header-cta-desktop {
     display: none;
   }
   .mobile-menu-toggle {
     display: inline-flex;
+  }
+  .section {
+    padding: 48px 0;
+  }
+  .container {
+    padding: 0 16px;
+  }
+  .hero {
+    padding: 28px 0 44px;
+  }
+  .hero-cta-row .btn {
+    width: 100%;
   }
   .hero-plan-cards {
     grid-template-columns: 1fr;
@@ -1548,14 +1681,51 @@ button {
   .form-row-2 {
     grid-template-columns: 1fr;
   }
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+  .sub-showcase {
+    padding: 20px 16px;
+  }
+  .sub-dashed-card {
+    padding: 18px 14px;
+  }
   .hero-photo-frame img {
-    height: 340px;
+    height: 290px;
+  }
+  .hero-logo-float {
+    width: 72px;
+    height: 72px;
+    top: -10px;
+    right: -4px;
   }
   .hero-price-float {
-    left: 12px;
-    bottom: 12px;
+    left: 10px;
+    bottom: 10px;
+    padding: 10px 14px;
+  }
+  .wa-fab {
+    bottom: 78px;
+    right: 14px;
+    padding: 12px 14px;
   }
   .wa-fab span {
     display: none;
+  }
+  .mobile-bag-bar.visible {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1050;
+    background: var(--sw-forest-dark);
+    color: #ffffff;
+    padding: 10px 16px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 2px solid var(--sw-lime);
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.22);
   }
 }
