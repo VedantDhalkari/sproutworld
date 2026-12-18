@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – Sprout World | Fresh Sprout Bowls, Salads &amp; Prep Packs</title>
+  <meta name="description" content="Browse Sprout World's fresh ₹99 sprout bowls, ₹150 Rajma-Paneer bowl, green salads, soaked sprouts, and chopped vegetable packs. Order direct on WhatsApp: 8149392776." />
+  <link rel="icon" type="image/jpeg" href="../assets/images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Geologica:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-tagline"><span>🌱</span><span>ताजे, स्वच्छ आणि पौष्टिक स्प्राऊट बाऊल • FSSAI Reg: 21526081003771</span></div>
+      <div class="topbar-right">
+        <a class="topbar-link" href="https://wa.me/918149392776" target="_blank" rel="noopener">WhatsApp Orders: <strong>+91 8149392776</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="../index.html">
+        <img class="brand-logo" src="../assets/images/logo.jpeg" alt="Sprout World Logo" />
+        <div class="brand-text">
+          <span class="brand-name">SPROUT WORLD</span>
+          <span class="brand-sub">The Veggies • Sprouts • Snacks • Salads</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="index.html" class="active">Menu</a></li>
+          <li><a href="../subscriptions/index.html">Subscriptions</a></li>
+          <li><a href="../about-us/index.html">About Us</a></li>
+          <li><a href="../contact-us/index.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="bag-btn" data-open-bag>
+          <span>Order Bag</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
+        <a class="btn btn-wa btn-sm header-cta-desktop" href="https://wa.me/918149392776?text=Hello%20Sprout%20World!%20I%20would%20like%20to%20order%20from%20your%20menu." target="_blank" rel="noopener">WhatsApp Order</a>
+        <button id="sw-mobile-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+    <div id="sw-mobile-nav" class="mobile-nav">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="index.html">Menu</a></li>
+        <li><a href="../subscriptions/index.html">Subscriptions</a></li>
+        <li><a href="../about-us/index.html">About Us</a></li>
+        <li><a href="../contact-us/index.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Fresh Daily Menu</h1>
+      <p>आमच्याकडे उपलब्ध पदार्थ — Choose ready-to-eat sprout bowls, protein-packed Rajma-Paneer, or zero-prep soaked sprouts &amp; chopped veggies.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="menu-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-menu-filter="all">All Items (8)</button>
+        <button type="button" class="tab-btn" data-menu-filter="sprouts">Sprout Bowls (₹99)</button>
+        <button type="button" class="tab-btn" data-menu-filter="salads">Salads &amp; Protein</button>
+        <button type="button" class="tab-btn" data-menu-filter="prep">Soaked &amp; Cut Veggies</button>
+      </div>
+
+      <div id="sw-menu-grid" class="menu-grid"></div>
+
+      <div style="margin-top:44px; background:var(--sw-lime-soft); border:1.5px dashed #9fbe6b; border-radius:20px; padding:26px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:18px;">
+        <div>
+          <h3 style="font-family:var(--sw-head); font-size:1.7rem; color:var(--sw-forest);">Ordering for Office, Hostel, or Gym Group?</h3>
+          <p style="color:var(--sw-muted); max-width:600px;">We prepare bulk sprout bowls, soaked sprout packs, and freshly cut vegetables on advance WhatsApp booking. Delivery charges apply per km as per Pune distance.</p>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary" data-open-bag>Open Order Bag</button>
+          <a class="btn btn-wa" href="https://wa.me/918149392776?text=Hello%20Sprout%20World!%20I%20want%20to%20enquire%20about%20bulk%20/%20custom%20pack%20orders." target="_blank" rel="noopener">Bulk WhatsApp Enquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/images/logo.jpeg" alt="Sprout World Logo" />
+            <div><h3>SPROUT WORLD</h3><small style="color:var(--sw-lime);">The Veggies • Sprouts • Snacks • Salads</small></div>
+          </div>
+          <p style="font-size:0.9rem; margin-bottom:12px;">Fresh, hygienic &amp; nutritious sprout bowls &amp; salads made daily in Ambegaon BK, Pune.</p>
+          <span class="fssai-pill">FSSAI Reg. No.: 21526081003771</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="index.html">Full Menu</a></li>
+            <li><a href="../subscriptions/index.html">Subscriptions</a></li>
+            <li><a href="../about-us/index.html">About &amp; Licenses</a></li>
+            <li><a href="../contact-us/index.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <ul class="footer-links">
+            <li><a href="../privacy-policy/index.html">Privacy Policy</a></li>
+            <li><a href="../shipping-policy/index.html">Delivery &amp; Shipping</a></li>
+            <li><a href="../refund-cancellation-policy/index.html">Refund &amp; Cancellation</a></li>
+            <li><a href="../terms-conditions/index.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li>💬 <a href="https://wa.me/918149392776" target="_blank" rel="noopener">WhatsApp: +91 8149392776</a></li>
+            <li>📞 Alt: +91 9890382167</li>
+            <li>✉️ sproutworld11@gmail.com</li>
+            <li>📍 Ambegaon BK, Pune – 411046</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Sprout World. All Rights Reserved.</span>
+        <span>Proprietor: Gayatri Deepak Dhalkari</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" href="https://wa.me/918149392776?text=Hello%20Sprout%20World!%20I%20want%20to%20order." target="_blank" rel="noopener"><span>💬 Order on WhatsApp</span></a>
+  <script src="../assets/js/main.js" data-root-prefix="../"></script>
+</body>
+</html>
